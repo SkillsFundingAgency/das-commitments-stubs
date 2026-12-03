@@ -10,11 +10,20 @@
  *   "404"     -> 404
  *   "500"     -> 500
  *   "DECIMAL" -> 1234.56 (tests decimal handling)
+ *   known learnAimRefs used by the system acceptance tests -> their real value (see KNOWN_VALUES)
  *   anything else -> 1000
  */
 
 const DEFAULT_VALUE = 1000;
 const DECIMAL_VALUE = 1234.56;
+
+// Real English & Maths values for the learnAimRefs used by das-funding-system-acceptance-tests
+const KNOWN_VALUES = {
+    "60075880": 471,
+    "60147003": 864,
+    "60342651": 941,
+    "60342869": 724
+};
 
 module.exports = function(app) {
 
@@ -37,7 +46,9 @@ module.exports = function(app) {
             return res.status(500).json("Internal Server Error (stub)");
         }
 
-        const value = learnAimRef === "DECIMAL" ? DECIMAL_VALUE : DEFAULT_VALUE;
+        const value = learnAimRef === "DECIMAL"
+            ? DECIMAL_VALUE
+            : (KNOWN_VALUES[learnAimRef] ?? DEFAULT_VALUE);
 
         // res.json emits a bare number, e.g. 1000 or 1234.56
         res.json(value);
