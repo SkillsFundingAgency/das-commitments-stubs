@@ -29044,8 +29044,14 @@
         },
         {
           "maxEmployerLevyCap": 17000,
-          "effectiveTo": null,
+          "effectiveTo": "2025-07-06T00:00:00",
           "effectiveFrom": "2021-06-01T00:00:00",
+          "duration": 30
+        },
+        {
+          "maxEmployerLevyCap": 19000,
+          "effectiveTo": null,
+          "effectiveFrom": "2025-07-07T00:00:00",
           "duration": 30
         }
       ],
@@ -45824,6 +45830,106 @@
       "coreDuties": [],
       "integratedApprenticeship": false,
       "sectorCode": 0
+    },
+    {
+      "standardUId": "FA0811_1.0",
+      "ifateReferenceNumber": "FA0811",
+      "larsCode": 811,
+      "status": "Approved for delivery",
+      "searchScore": null,
+      "title": "Foundation apprenticeship (stub for system acceptance tests)",
+      "level": 6,
+      "version": "1.0",
+      "overviewOfRole": "Solve real-world problems using a combination of mechanical and electrical engineering expertise.",
+      "keywords": "Electro-mechanical engineer|engineering|mechnical|electrical|design|development|manufacturing|research",
+      "route": "Engineering and manufacturing",
+      "typicalJobTitles": "Electro-mechanical engineer|Mechatronics engineer|Robotics engineer|Design engineer|Mechanical engineer|Electrical engineer|Systems engineer|Manufacturing engineer|Test engineer|Instrument engineer",
+      "skills": [
+        "Communicate technical information with others at all levels, including technical reports and the use of digital tools. ",
+        "Follow a methodical approach to engineering problem solving.",
+        "Establish and report engineering design briefs.",
+        "Produce mechanical and electrical designs / drawings / sketches using Computer Aided Design (CAD) and manual systems. ",
+        "Model real-world mechanical systems efficiently.",
+        "Select the design solution for a given electro-mechanical engineering application and environment using data to inform their decisions.",
+        "Integrate electrical and mechanical engineering systems, considering new and emerging technologies.",
+        "Use appropriate equipment to develop and execute test plans to support electro-mechanical product validation and approval.",
+        "Design functional electronic systems and circuits from component level. ",
+        "Write and document structured programming code for electro-mechanical systems.",
+        "Fabricate engineering components and assemblies using specialist manufacturing methods and hand fitting techniques.",
+        "Assemble, wire, program and test electrical equipment, motors and control systems.",
+        "Plan, manage and lead engineering projects.",
+        "Perform risk management for engineering activities.",
+        "Comply with statutory and organisational safety requirements."
+      ],
+      "knowledge": [
+        "Mathematics: the mathematical techniques and methods required to model mechanical and electrical systems: algebra, calculus, geometry, trigonometry, statistics.",
+        "Engineering design: the creative design process including defining the problem, creating ideas and testing the solution using tools to support the process such as root cause analysis; requirements definition; research and development; solution generation, prototyping; simulation; benchmarking and testing. ",
+        "Systems design: the system lifecycle from concept to disposal; requirements validation and verification; architecture definition, sub-system design and testing; integration; design for supportability/maintainability; functional safety, cyber vulnerability and secure data handling.",
+        "Mechanics: the fundamental laws of static and dynamic classical mechanics and their application to mechanical systems: force and moment systems, free body diagrams, equilibrium, friction, beam theory, hydrostatics, kinematics, Work-Energy and Impulse-Momentum methods, vector algebra, scalar and graphical approaches.",
+        "Structures: analysis and modelling for the determination of the effects of loads on physical structures, mechanisms, and their associated components: static and fatigue stress, structural failure modes, safe-life and fail-safe design, Finite Element Analysis. ",
+        "Materials: the main classes of engineering materials and their associated mechanical, electrical and environmental properties. How to select appropriate materials to achieve manufacturing and design goals. Thermal treatments and coatings. How to use software to model material properties and behaviour, analysis of experimental results. Avoidance, use and disposal of harmful materials according to appropriate environmental regulations.",
+        "Thermodynamics: core thermodynamic concepts, system types and the application to engineering systems: basic power cycles and their thermodynamic analysis (steam, gas turbine and reciprocating internal combustion engine), modern power plants (including refrigeration and heat pump plant).",
+        "Electrical and electronic engineering: theory and design of equipment and systems which use electricity and electromagnetism, and the fundamental laws and theorems that govern electronic circuits:function of common digital and analogue electronic devices, passive circuit behaviour, modelling circuits, active electronic components, transformers, AC/DC, power electronics, motors and drives.",
+        "Control & instrumentation: theoretical and practical aspects of analogue and digital control system design and tuning to meet performance objectives: transducer systems and operation; measurement applications and error; principles of closed loop control systems and feedback strategies; block diagrams, root-loci, Bode diagrams, Nyquist plots;  methodologies of classical control with applications to Electrical, Mechanical and Mechatronics systems.",
+        "Digital and embedded systems: embedded systems and their development, number systems, Boolean algebra, logic gates, logic expressions, combinational logic, A/D and D/A converters, computer/microcomputer systems and architectures.",
+        "Sensors, actuators and mechanisms: Linear mechanisms (springs, levers, links, pulleys), rotational mechanisms (universal joints, gears and cams), energy storage and controlled release mechanisms. Sensor types, transfer and environmental characteristics, sensor signal conditioning and processing, digital data acquisition, sensor integration into embedded systems, transmission and receipt of sensor data. ",
+        "Structured software, coding and automation: how to create and use computer programming applied to engineering systems, including real-time applications and automated control. Data handling considerations (including data protection and encryption), data analytics and introduction to machine learning.",
+        "Manufacturing: the considerations when turning raw materials into a finished product in the most efficient way possible: common methods and models for the manufacturing process, design for manufacture, production drawings, quality control.",
+        "Project management: project planning, management of risks, commercial awareness (costs, overheads, gross margin, net margin, profit, cash), resourcing and quality assurance.",
+        "Safety requirements: statutory, organisational and environmental.",
+        "Computer-aided design: 2D and 3D CAD using software packages.",
+        "Fluid dynamics: different fluid flow types and the application to turbo machinery and hydraulics: laminar and turbulent flow, boundary conditions, drag and friction, compressible flow."
+      ],
+      "behaviours": [
+        "Hold paramount the health and safety of themselves and others, and model health and safety conscious behaviour.",
+        "Self-motivated, work independently and take responsibility for their actions. Set themselves challenging personal targets and make own decisions.",
+        "Communicate confidently to create and maintain working relationships. Be respectful.",
+        "Work collaboratively as a team player. Able to work effectively within a team and interact with / help others when required. ",
+        "Prioritise quality. Follow rules, procedures and principles in ensuring work completed is fit for purpose, and pay attention to detail / error checks throughout activities.",
+        "Adjust to different conditions, technologies, situations and environments and to new and emerging technologies. ",
+        "Exercise responsibilities in an ethical manner, with openness, fairness and honesty. ",
+        "Respect the environment and the public good. Consider sustainability and the adverse effects of projects and tasks on the wider world, in the short and longer term. ",
+        "Commit to personal learning and professional development.",
+        "Commit to professional standards (or codes of conduct) of their employer and the wider industry."
+      ],
+      "standardPageUrl": "https://www.instituteforapprenticeships.org/apprenticeship-standards/electro-mechanical-engineer-v1-0",
+      "integratedDegree": "non-degree qualification",
+      "sectorSubjectAreaTier2": 4.1,
+      "sectorSubjectAreaTier2Description": "Engineering",
+      "apprenticeshipFunding": [
+        {
+          "maxEmployerLevyCap": 5000,
+          "effectiveFrom": "2025-08-01T00:00:00",
+          "effectiveTo": null,
+          "duration": 12,
+          "durationUnit": "Months"
+        }
+      ],
+      "standardDates": {
+        "lastDateStarts": null,
+        "effectiveTo": null,
+        "effectiveFrom": "2020-12-16T00:00:00"
+      },
+      "otherBodyApprovalRequired": false,
+      "approvalBody": "",
+      "duties": [
+        "Identify and derive technical requirements for electro-mechanical projects or systems. The right requirements will ensure that any compliant final product will provide the desired function and performance, i.e. solve the problem at hand. ",
+        "Design or redesign electro-mechanical products or systems to fulfil customer and technical requirements. The design must consider the interface between the mechanical and electrical elements of the product. ",
+        "Create and utilise technical analyses models or simulations to predict the performance of products or systems. This includes modelling and analysis of electrical circuit behaviour and of mechanical behaviour (for example structural strength, kinematics, dynamic response).",
+        "Build or oversee the production of prototype systems, components or specimens to test functionality and performance of products.",
+        "Develop, define and execute testing of products or systems including:\r\na) Gathering and use of existing data to establish test needs\r\nb) Development testing of concept solutions and alternative designs\r\nc) Qualification testing of final design, including safety cases ",
+        "Analyse test data and in-service data to review the suitability and performance of products or systems, including big data analytics.",
+        "Verify that products/systems comply with legislative and company standards throughout the life cycle, including quality, environmental, health & safety standards. ",
+        "Review performance of in-service products/systems, assess the cause of any faults or problems, and propose ways to fix them. ",
+        "Plan and lead the delivery of an allocated work stream, ensuring integration with the wider project and company objectives/strategies. ",
+        "Communicate information, progress, risks and issues at all levels of the business, including through formal technical reports.",
+        "Contribute to risk identification and risk management processes within the scope of allocated work stream. "
+      ],
+      "coreAndOptions": false,
+      "coreDuties": [],
+      "integratedApprenticeship": false,
+      "sectorCode": 71,
+      "ApprenticeshipType": "FoundationApprenticeship"
     }
   ]
 }
